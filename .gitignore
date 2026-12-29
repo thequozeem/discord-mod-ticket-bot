@@ -1,0 +1,5 @@
+.env
+xp.json
+warns.json
+__pycache__/
+*.pyc
